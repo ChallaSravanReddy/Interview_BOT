@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+openai
+sentence-transformers
+openai-whisper
+gTTS
+sqlalchemy
+python-dotenv
+python-multipart
+pydantic
